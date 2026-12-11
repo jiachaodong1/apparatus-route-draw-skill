@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="70mm" viewBox="0 0 1200 700">
+  <g id="layer-nodes">
+    <rect id="n1" x="80" y="200" width="300" height="160" rx="14" fill="#E4EFF7" stroke="#2B5D8A" stroke-width="3"/>
+    <text id="t1" x="230" y="295" font-size="44" text-anchor="middle" font-family="sans-serif">SMAD2</text>
+    <rect id="n2" x="800" y="200" width="300" height="160" rx="14" fill="#E4F1E8" stroke="#009E73" stroke-width="3"/>
+    <text id="t2" x="950" y="295" font-size="44" text-anchor="middle" font-family="sans-serif">COL3A1</text>
+    <path id="e1" d="M 380 280 L 800 280" fill="none" stroke="#333" stroke-width="4"/>
+    <text id="t3" x="590" y="250" font-size="30" text-anchor="middle" font-family="sans-serif">activates</text>
+  </g>
+<metadata id="edit-record">{"edited_by": "apparatus-route-draw edit.py", "edited_at": "2026-12-11T17:46:54Z", "ops": [{"op": 1, "kind": "replace_text_global", "raw": {"op": "replace_text_global", "old": "SMAD3", "new": "SMAD2", "origin": "task_text"}, "targets": [{"id": "t1", "before": "SMAD3", "after": "SMAD2"}], "status": "applied"}, {"op": 2, "kind": "replace_text_global", "raw": {"op": "replace_text_global", "old": "COL1A1", "new": "COL3A1", "origin": "task_text"}, "targets": [{"id": "t2", "before": "COL1A1", "after": "COL3A1"}], "status": "applied"}], "source_sha256": "116dbd9b3d8e0d027a1b8b4793835f261d4695de460481509dac9ec1e779b64b"}</metadata></svg>

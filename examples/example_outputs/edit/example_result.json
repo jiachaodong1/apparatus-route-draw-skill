@@ -1,0 +1,177 @@
+{
+  "case_id": "SYN-EDIT-01",
+  "status": "success",
+  "status_reasons": [],
+  "summary": "Source-preserving edit: 2/2 operations applied; 7/7 element ids untouched.",
+  "editable_source": "figure.svg",
+  "export_artifact": "figure.pdf",
+  "content_map": "content_map.json",
+  "artifacts": {
+    "editable_source": {
+      "path": "figure.svg",
+      "bytes": 1476,
+      "sha256": "8ad3be6abebf137415841046574dc721320b72e02e50afae201b148f01aaf604"
+    },
+    "pdf": {
+      "path": "figure.pdf",
+      "bytes": 7488,
+      "sha256": "6ece2e84c44f96163914c9104821eae5d457421772e7cf9ef8f248346696226e"
+    },
+    "png": {
+      "path": "figure.png",
+      "bytes": 24558,
+      "sha256": "d7470200284fbdaeb46c7ce351673bcc63c8db77f134fb7704c9fae9ee3fa3fb"
+    },
+    "edit_report": {
+      "path": "edit_report.json",
+      "bytes": 5690,
+      "sha256": "7bb5b323ab40338741295226c50f39d63c26316c9eb43264eef9c4fa88c3363a"
+    },
+    "content_map": {
+      "path": "content_map.json",
+      "bytes": 985,
+      "sha256": "972c05ce8ffad564a7405becbe6a3d98e53c743bd78fa5aa33ccbb3e58ae9deb"
+    },
+    "verification": {
+      "path": "verification_report.json",
+      "bytes": 5708,
+      "sha256": "bc4f8a70789e1b744b79cea6de1921a6a0e315b318cb2b84125a214b9a9a0795"
+    }
+  },
+  "sources": [
+    {
+      "source_kind": "svg",
+      "source_path": "/tmp/playground-run-786-VLXUyF/skill/examples/edit_case/input/original.svg",
+      "source_sha256": "116dbd9b3d8e0d027a1b8b4793835f261d4695de460481509dac9ec1e779b64b",
+      "conversion": "none",
+      "note": "original SVG preserved as the edit base"
+    }
+  ],
+  "verification": {
+    "status": "pass",
+    "checks": [
+      {
+        "code": "SVG-PARSE",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "code": "SVG-TEXT",
+        "status": "pass",
+        "detail": "3 text elements"
+      },
+      {
+        "code": "SVG-NO-RASTER",
+        "status": "pass",
+        "detail": "0 <image> elements"
+      },
+      {
+        "code": "SVG-LAYERS",
+        "status": "warn",
+        "detail": "layer-nodes (source figure preserved as supplied; edit record added)"
+      },
+      {
+        "code": "SVG-METADATA",
+        "status": "pass",
+        "detail": "SIR metadata block present"
+      },
+      {
+        "code": "SVG-ENTITY-IDS",
+        "status": "pass",
+        "detail": "missing: []"
+      },
+      {
+        "code": "SVG-CONNECTION-IDS",
+        "status": "pass",
+        "detail": "missing: []"
+      },
+      {
+        "code": "SVG-ARROWHEADS",
+        "status": "pass",
+        "detail": "0 marker-end for 0 directed connections"
+      },
+      {
+        "code": "SVG-NO-START-ARROWS",
+        "status": "pass",
+        "detail": "0 marker-start (direction ambiguity)"
+      },
+      {
+        "code": "PDF-PAGE-SIZE",
+        "status": "pass",
+        "detail": "page [120.0, 70.0] mm vs canvas [120.0, 70.0]"
+      },
+      {
+        "code": "PDF-TEXT",
+        "status": "pass",
+        "detail": "23 chars extractable"
+      },
+      {
+        "code": "PDF-EMBEDDED",
+        "status": "pass",
+        "detail": "fonts=['ANYRUC+DejaVuSans']"
+      },
+      {
+        "code": "PNG-SIZE",
+        "status": "pass",
+        "detail": "1417x827 vs expected [1417, 827]"
+      },
+      {
+        "code": "PNG-DPI",
+        "status": "pass",
+        "detail": "dpi=[300.0, 300.0] expected 300"
+      },
+      {
+        "code": "PNG-INK",
+        "status": "pass",
+        "detail": "ink ratio 0.9998"
+      },
+      {
+        "code": "EDIT-OPS-APPLIED",
+        "status": "pass",
+        "detail": "2 ops applied, 0 errors"
+      },
+      {
+        "code": "EDIT-UNTOUCHED",
+        "status": "pass",
+        "detail": "7/7 ids untouched"
+      },
+      {
+        "code": "EDIT-NO-RASTER",
+        "status": "pass",
+        "detail": "0 <image> elements"
+      }
+    ]
+  },
+  "exceptions": [
+    {
+      "kind": "export_check",
+      "code": "SVG-LAYERS",
+      "detail": "layer-nodes (source figure preserved as supplied; edit record added)"
+    }
+  ],
+  "uncertainty": [],
+  "output_contract": [
+    "case_id",
+    "status",
+    "editable_source",
+    "export_artifact",
+    "content_map",
+    "compliance_checks",
+    "exceptions"
+  ],
+  "provenance": {
+    "tool": "apparatus-route-draw edit.py",
+    "skill_version": "1.1.0",
+    "generated_at": "2026-12-11T17:46:54Z",
+    "source": {
+      "source_kind": "svg",
+      "source_path": "/tmp/playground-run-786-VLXUyF/skill/examples/edit_case/input/original.svg",
+      "source_sha256": "116dbd9b3d8e0d027a1b8b4793835f261d4695de460481509dac9ec1e779b64b",
+      "conversion": "none",
+      "note": "original SVG preserved as the edit base"
+    }
+  },
+  "compliance_checks": "see result.json",
+  "example": true,
+  "note": "Synthetic example (not an official case); exports were deleted from the shipped copy."
+}

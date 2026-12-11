@@ -1,0 +1,29 @@
+{
+  "case_id": "SYN-APP-01",
+  "title": "合成示例：进料-反应-分离-检测装置（非正式案例）",
+  "task_type": "apparatus",
+  "materials": [
+    {
+      "path": "materials/apparatus.txt",
+      "role": "装置与连接说明"
+    }
+  ],
+  "output_contract": {
+    "editable_source": {
+      "format": "svg",
+      "required": true
+    },
+    "export_artifact": {
+      "format": "pdf",
+      "required": true
+    },
+    "figure_png": {
+      "format": "png",
+      "required": true
+    },
+    "content_map": {
+      "format": "json",
+      "required": true
+    }
+  }
+}

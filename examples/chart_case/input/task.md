@@ -1,0 +1,1 @@
+Plot the supplied source data as a grouped bar chart with SD error bars and n; do not aggregate replicates.

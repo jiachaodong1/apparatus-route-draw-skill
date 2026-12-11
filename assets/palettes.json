@@ -1,0 +1,31 @@
+{
+  "schema_version": "palette/1.0",
+  "source": "Okabe & Ito 2008, colour-blind safe palette",
+  "series": ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#8C564B", "#666666"],
+  "entity_types": {
+    "reactor": {"fill": "#DCEBF5", "stroke": "#0072B2"},
+    "vessel": {"fill": "#E4EFF7", "stroke": "#2B5D8A"},
+    "tank": {"fill": "#E4F1E8", "stroke": "#009E73"},
+    "pump": {"fill": "#FFF1D6", "stroke": "#E69F00"},
+    "valve": {"fill": "#FBE6DF", "stroke": "#D55E00"},
+    "heat_exchanger": {"fill": "#F3E6F2", "stroke": "#CC79A7"},
+    "column": {"fill": "#E6E6F0", "stroke": "#5B5B8A"},
+    "sensor": {"fill": "#E3F2F7", "stroke": "#56B4E9"},
+    "instrument": {"fill": "#E3F2F7", "stroke": "#56B4E9"},
+    "step": {"fill": "#EAF1FB", "stroke": "#2B5D8A"},
+    "decision": {"fill": "#FFF6DA", "stroke": "#B8860B"},
+    "phase": {"fill": "#F7F7F2", "stroke": "#555555"},
+    "milestone": {"fill": "#FFF2CC", "stroke": "#B8860B"},
+    "waste": {"fill": "#EDEDED", "stroke": "#7F7F7F"}
+  },
+  "connection_kinds": {
+    "material": {"colour": "#0072B2", "dash": null, "arrow": true},
+    "energy": {"colour": "#E69F00", "dash": "10 6", "arrow": true},
+    "signal": {"colour": "#56B4E9", "dash": "3 5", "arrow": true},
+    "control": {"colour": "#CC79A7", "dash": "14 5 3 5", "arrow": true},
+    "waste": {"colour": "#7F7F7F", "dash": "8 5", "arrow": true},
+    "physical": {"colour": "#333333", "dash": null, "arrow": false},
+    "feedback": {"colour": "#D55E00", "dash": "10 5", "arrow": true},
+    "dependency": {"colour": "#6A6A6A", "dash": "6 5", "arrow": true}
+  }
+}

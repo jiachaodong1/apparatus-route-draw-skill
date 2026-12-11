@@ -1,0 +1,1 @@
+Edit the supplied SVG: change the label SMAD3 to SMAD2 and replace COL1A1 with COL3A1. Keep all other elements and ids intact.

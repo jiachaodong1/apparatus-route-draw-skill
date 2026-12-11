@@ -1,0 +1,244 @@
+{
+  "case_id": "SYN-ROUTE-01",
+  "status": "success",
+  "status_reasons": [
+    "EXAMPLE ONLY: PNG/PDF are produced at runtime and omitted from the text-only submission."
+  ],
+  "summary": "三阶段研究技术路线: 0 entities, 0 connections, 0 steps, 3 phases; SVG + PDF/PNG exports, source-anchored.",
+  "editable_source": "figure.svg",
+  "export_artifact": "figure.pdf",
+  "content_map": "content_map.json",
+  "artifacts": {
+    "editable_source": {
+      "path": "figure.svg",
+      "bytes": 20113,
+      "sha256": "b0a57091d19fefae64472967dec0de4d4b92d13ee73a67a3b5dd03e0ded1511d"
+    },
+    "pdf": {
+      "path": "figure.pdf",
+      "bytes": 36693,
+      "sha256": "8b3b2868bfce01701de66fd7b34b79a8591ea8b5678ead8bdcb566cf15607d48"
+    },
+    "png": {
+      "path": "figure.png",
+      "bytes": 286140,
+      "sha256": "9e59e617c227dd64f09277bff48b3f30577e92c295b3e6fa9c405b7fea08a060"
+    },
+    "figure_spec": {
+      "path": "figure_spec.json",
+      "bytes": 11899,
+      "sha256": "9250668a32382c42fae2ec3e5cba346417019a7e321535e70049462e8c5f000c"
+    },
+    "content_map": {
+      "path": "content_map.json",
+      "bytes": 3429,
+      "sha256": "3a65b7acc92cf447ee57752c4fce080493beeded11dd2a7fe6da59d475f6badc"
+    },
+    "source_map": {
+      "path": "source_map.json",
+      "bytes": 1421,
+      "sha256": "5d575821626a23fd7b56a71cdfadec46aacf4dcf7af05eaa52946e255065dd48"
+    },
+    "evidence": {
+      "path": "evidence.jsonl",
+      "bytes": 1146,
+      "sha256": "62a0e172260eaf98a5f91a6ad56e4dbefb379503e5bd55ec2506a7080ef8b3cb"
+    }
+  },
+  "sources": [
+    [
+      "",
+      null,
+      "S0001"
+    ],
+    [
+      "",
+      null,
+      "S0002"
+    ],
+    [
+      "",
+      null,
+      "S0003"
+    ]
+  ],
+  "evidence_summary": {
+    "drawn_items": 3,
+    "anchored": 3,
+    "anchor_rate": 1.0
+  },
+  "verification": {
+    "status": "pass",
+    "plan_errors": 0,
+    "plan_warnings": 0,
+    "export_fail": 0,
+    "export_warn": 0,
+    "checks": [
+      {
+        "code": "SVG-PARSE",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "code": "SVG-TEXT",
+        "status": "pass",
+        "detail": "46 text elements"
+      },
+      {
+        "code": "SVG-NO-RASTER",
+        "status": "pass",
+        "detail": "0 <image> elements"
+      },
+      {
+        "code": "SVG-LAYERS",
+        "status": "pass",
+        "detail": "layer-background, layer-title, layer-content, layer-connections, layer-phases, layer-footer"
+      },
+      {
+        "code": "SVG-METADATA",
+        "status": "pass",
+        "detail": "SIR metadata block present"
+      },
+      {
+        "code": "SVG-ENTITY-IDS",
+        "status": "pass",
+        "detail": "missing: []"
+      },
+      {
+        "code": "SVG-CONNECTION-IDS",
+        "status": "pass",
+        "detail": "missing: []"
+      },
+      {
+        "code": "SVG-ARROWHEADS",
+        "status": "pass",
+        "detail": "6 marker-end for 0 directed connections"
+      },
+      {
+        "code": "SVG-NO-START-ARROWS",
+        "status": "pass",
+        "detail": "0 marker-start (direction ambiguity)"
+      },
+      {
+        "code": "SVG-PHASE-ARROWS",
+        "status": "pass",
+        "detail": "4 phase arrows for 4 expected"
+      },
+      {
+        "code": "PDF-PAGE-SIZE",
+        "status": "pass",
+        "detail": "page [200.0, 120.0] mm vs canvas [200.0, 120.0]"
+      },
+      {
+        "code": "PDF-TEXT",
+        "status": "pass",
+        "detail": "576 chars extractable"
+      },
+      {
+        "code": "PDF-EMBEDDED",
+        "status": "pass",
+        "detail": "fonts=['MGLFUO+CairoFont-0-1', 'AFFKAT+DejaVuSans-Bold', 'HRGKLS+DroidSansFallback', 'IYJUEV+DejaVuSans']"
+      },
+      {
+        "code": "PDF-CJK-FONT",
+        "status": "pass",
+        "detail": "CJK text present (45 runs); fonts=['MGLFUO+CairoFont-0-1', 'AFFKAT+DejaVuSans-Bold', 'HRGKLS+DroidSansFallback', 'IYJUEV+DejaVuSans']; CJK extracted"
+      },
+      {
+        "code": "PDF-LABELS-EXTRACTABLE",
+        "status": "pass",
+        "detail": "0/0 entity labels found in normalized extracted text"
+      },
+      {
+        "code": "PNG-SIZE",
+        "status": "pass",
+        "detail": "2362x1417 vs expected [2362, 1417]"
+      },
+      {
+        "code": "PNG-DPI",
+        "status": "pass",
+        "detail": "dpi=[300.0, 300.0] expected 300"
+      },
+      {
+        "code": "PNG-INK",
+        "status": "pass",
+        "detail": "ink ratio 0.2175"
+      }
+    ]
+  },
+  "export": {
+    "canvas_mm": [
+      200.0,
+      120.0
+    ],
+    "dpi": 300,
+    "png_px": [
+      2362,
+      1417
+    ],
+    "pdf": true,
+    "png": true,
+    "font_cjk": "Droid Sans Fallback",
+    "font_cjk_ok": true
+  },
+  "uncertainty": [],
+  "omissions": [],
+  "exceptions": [],
+  "output_contract": {
+    "editable_source": {
+      "format": "svg",
+      "required": true
+    },
+    "export_artifact": {
+      "format": "pdf",
+      "required": true
+    }
+  },
+  "output_contract_values": {
+    "editable_source": {
+      "required": true,
+      "format": "svg",
+      "filename": "",
+      "status": "provided",
+      "path": "figure.svg",
+      "sha256": "b0a57091d19fefae64472967dec0de4d4b92d13ee73a67a3b5dd03e0ded1511d",
+      "bytes": 20113
+    },
+    "export_artifact": {
+      "required": true,
+      "format": "pdf",
+      "filename": "",
+      "status": "provided",
+      "path": "figure.pdf",
+      "sha256": "8b3b2868bfce01701de66fd7b34b79a8591ea8b5678ead8bdcb566cf15607d48",
+      "bytes": 36693
+    }
+  },
+  "contract_unresolved": [],
+  "provenance": {
+    "tool": "apparatus-route-draw",
+    "skill_version": "1.1.0",
+    "sir_version": "1.0",
+    "generated_at": "2026-12-11T17:46:54Z",
+    "plan_curation": {
+      "state": "curated"
+    },
+    "render": {
+      "scale": 1.0,
+      "overflow": false,
+      "natural": [
+        1390.0,
+        566.2
+      ]
+    }
+  },
+  "run": {
+    "case_id": "SYN-ROUTE-01",
+    "input_mode": "generate",
+    "diagram_kind": "route",
+    "model": "runtime",
+    "harness": "runtime"
+  },
+  "example": true,
+  "note": "Synthetic example (not an official case); exports were deleted from the shipped copy."
+}

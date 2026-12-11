@@ -1,0 +1,247 @@
+{
+  "case_id": "SYN-CHART-01",
+  "status": "success",
+  "status_reasons": [
+    "EXAMPLE ONLY: PNG/PDF are produced at runtime and omitted from the text-only submission."
+  ],
+  "summary": "合成示例：分组柱状图（非正式案例）: 0 entities, 0 connections, 0 steps, 0 phases; SVG + PDF/PNG exports, source-anchored.",
+  "editable_source": "figure.svg",
+  "export_artifact": "figure.pdf",
+  "content_map": "content_map.json",
+  "artifacts": {
+    "editable_source": {
+      "path": "figure.svg",
+      "bytes": 10237,
+      "sha256": "8325bf8f73321eebfac01ea79aa209dfc85679226ac5a7cc65a8556b0dc586af"
+    },
+    "pdf": {
+      "path": "figure.pdf",
+      "bytes": 14661,
+      "sha256": "4112de8d12af40e703ae30874c57d3b4d4644d81e0a16e260b56bf87d7687a67"
+    },
+    "png": {
+      "path": "figure.png",
+      "bytes": 80613,
+      "sha256": "09c30260b184f6fa2781f14b1aa4db401ca6b2cfd69cb4e3f3ee2bd9796e4a2b"
+    },
+    "figure_spec": {
+      "path": "figure_spec.json",
+      "bytes": 6637,
+      "sha256": "742aa548cae24ed743836b77004b1eaf9cd7915c41e63a2155c66a861914050c"
+    },
+    "content_map": {
+      "path": "content_map.json",
+      "bytes": 324,
+      "sha256": "b2d0152e3be9f6c45f3883e0eeaa0659bc38c2d4df8d0c5d319f34c3dcb08547"
+    },
+    "source_map": {
+      "path": "source_map.json",
+      "bytes": 177,
+      "sha256": "2ca2fd105893b6771ec60e761b2c10925add87a3e614612bb7c97becf6f67694"
+    },
+    "evidence": {
+      "path": "evidence.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sources": [],
+  "evidence_summary": {
+    "drawn_items": 0,
+    "anchored": 0,
+    "anchor_rate": 1.0
+  },
+  "verification": {
+    "status": "pass",
+    "plan_errors": 0,
+    "plan_warnings": 0,
+    "export_fail": 0,
+    "export_warn": 0,
+    "checks": [
+      {
+        "code": "SVG-PARSE",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "code": "SVG-TEXT",
+        "status": "pass",
+        "detail": "21 text elements"
+      },
+      {
+        "code": "SVG-NO-RASTER",
+        "status": "pass",
+        "detail": "0 <image> elements"
+      },
+      {
+        "code": "SVG-LAYERS",
+        "status": "pass",
+        "detail": "layer-background, layer-title, layer-content, layer-chart, layer-footer"
+      },
+      {
+        "code": "SVG-METADATA",
+        "status": "pass",
+        "detail": "SIR metadata block present"
+      },
+      {
+        "code": "SVG-ENTITY-IDS",
+        "status": "pass",
+        "detail": "missing: []"
+      },
+      {
+        "code": "SVG-CONNECTION-IDS",
+        "status": "pass",
+        "detail": "missing: []"
+      },
+      {
+        "code": "SVG-ARROWHEADS",
+        "status": "pass",
+        "detail": "0 marker-end for 0 directed connections"
+      },
+      {
+        "code": "SVG-NO-START-ARROWS",
+        "status": "pass",
+        "detail": "0 marker-start (direction ambiguity)"
+      },
+      {
+        "code": "SVG-CHART-MARKS",
+        "status": "pass",
+        "detail": "6 chart marks for 6 source values"
+      },
+      {
+        "code": "SVG-CHART-VALUES",
+        "status": "pass",
+        "detail": "6 values match the table"
+      },
+      {
+        "code": "PDF-PAGE-SIZE",
+        "status": "pass",
+        "detail": "page [180.0, 157.47] mm vs canvas [180.0, 157.4710743801653]"
+      },
+      {
+        "code": "PDF-TEXT",
+        "status": "pass",
+        "detail": "209 chars extractable"
+      },
+      {
+        "code": "PDF-EMBEDDED",
+        "status": "pass",
+        "detail": "fonts=['TSGVVK+CairoFont-0-1', 'WCYBIE+DejaVuSans']"
+      },
+      {
+        "code": "PDF-CJK-FONT",
+        "status": "pass",
+        "detail": "CJK text present (1 runs); fonts=['TSGVVK+CairoFont-0-1', 'WCYBIE+DejaVuSans']; CJK extracted"
+      },
+      {
+        "code": "PDF-LABELS-EXTRACTABLE",
+        "status": "pass",
+        "detail": "0/0 entity labels found in normalized extracted text"
+      },
+      {
+        "code": "PNG-SIZE",
+        "status": "pass",
+        "detail": "2126x1860 vs expected [2126, 1860]"
+      },
+      {
+        "code": "PNG-DPI",
+        "status": "pass",
+        "detail": "dpi=[300.0, 300.0] expected 300"
+      },
+      {
+        "code": "PNG-INK",
+        "status": "pass",
+        "detail": "ink ratio 0.0678"
+      }
+    ]
+  },
+  "export": {
+    "canvas_mm": [
+      180.0,
+      157.4710743801653
+    ],
+    "dpi": 300,
+    "png_px": [
+      2126,
+      1860
+    ],
+    "pdf": true,
+    "png": true,
+    "font_cjk": "Droid Sans Fallback",
+    "font_cjk_ok": true
+  },
+  "uncertainty": [],
+  "omissions": [],
+  "exceptions": [],
+  "output_contract": {
+    "editable_source": {
+      "format": "svg",
+      "required": true
+    },
+    "export_artifact": {
+      "format": "pdf",
+      "required": true
+    },
+    "figure_png": {
+      "format": "png",
+      "required": true
+    }
+  },
+  "output_contract_values": {
+    "editable_source": {
+      "required": true,
+      "format": "svg",
+      "filename": "",
+      "status": "provided",
+      "path": "figure.svg",
+      "sha256": "8325bf8f73321eebfac01ea79aa209dfc85679226ac5a7cc65a8556b0dc586af",
+      "bytes": 10237
+    },
+    "export_artifact": {
+      "required": true,
+      "format": "pdf",
+      "filename": "",
+      "status": "provided",
+      "path": "figure.pdf",
+      "sha256": "4112de8d12af40e703ae30874c57d3b4d4644d81e0a16e260b56bf87d7687a67",
+      "bytes": 14661
+    },
+    "figure_png": {
+      "required": true,
+      "format": "png",
+      "filename": "",
+      "status": "provided",
+      "path": "figure.png",
+      "sha256": "09c30260b184f6fa2781f14b1aa4db401ca6b2cfd69cb4e3f3ee2bd9796e4a2b",
+      "bytes": 80613
+    }
+  },
+  "contract_unresolved": [],
+  "provenance": {
+    "tool": "apparatus-route-draw",
+    "skill_version": "1.1.0",
+    "sir_version": "1.0",
+    "generated_at": "2026-12-11T17:46:54Z",
+    "plan_curation": {
+      "state": "curated"
+    },
+    "render": {
+      "scale": 1.0,
+      "overflow": false,
+      "natural": [
+        1210.0,
+        830.0
+      ]
+    }
+  },
+  "run": {
+    "case_id": "SYN-CHART-01",
+    "input_mode": "generate",
+    "diagram_kind": "chart",
+    "model": "runtime",
+    "harness": "runtime"
+  },
+  "figure_png": "figure.png",
+  "example": true,
+  "note": "Synthetic example (not an official case); exports were deleted from the shipped copy."
+}

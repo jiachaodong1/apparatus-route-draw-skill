@@ -1,0 +1,9 @@
+{
+  "schema_version": "style-preset/1.0",
+  "presets": {
+    "journal": {"canvas_mm": [180, 120], "dpi": 300, "base_font_pt": 7.5, "note": "single-column journal figure"},
+    "journal-wide": {"canvas_mm": [240, 130], "dpi": 300, "base_font_pt": 8, "note": "double-column journal figure"},
+    "slide": {"canvas_mm": [254, 143], "dpi": 300, "base_font_pt": 12, "note": "16:9 slide"},
+    "mono": {"canvas_mm": [180, 120], "dpi": 300, "base_font_pt": 8, "note": "print-friendly, colour-blind safe"}
+  }
+}

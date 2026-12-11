@@ -1,0 +1,296 @@
+{
+  "case_id": "SYN-APP-01",
+  "status": "success",
+  "status_reasons": [
+    "EXAMPLE ONLY: PNG/PDF are produced at runtime and omitted from the text-only submission."
+  ],
+  "summary": "进料-反应-分离-检测装置: 6 entities, 5 connections, 0 steps, 0 phases; SVG + PDF/PNG exports, source-anchored.",
+  "editable_source": "figure.svg",
+  "export_artifact": "figure.pdf",
+  "content_map": "content_map.json",
+  "artifacts": {
+    "editable_source": {
+      "path": "figure.svg",
+      "bytes": 13599,
+      "sha256": "068386d71342140f95670106d83d51313356c15afef0582cb81f50e17cc05bf6"
+    },
+    "pdf": {
+      "path": "figure.pdf",
+      "bytes": 30804,
+      "sha256": "512bc1a5741d7f93e785aed076f550f54bd0df207ca7d101c8f85334274d86ff"
+    },
+    "png": {
+      "path": "figure.png",
+      "bytes": 134270,
+      "sha256": "adcc332b1e156b7013aa707ab872328b71792f3f74af87bde9007445903aae42"
+    },
+    "figure_spec": {
+      "path": "figure_spec.json",
+      "bytes": 13199,
+      "sha256": "bc89fcd5a40e32d852e5621e055530241ba257533555d54714594c2d3c71cebd"
+    },
+    "content_map": {
+      "path": "content_map.json",
+      "bytes": 6536,
+      "sha256": "bc039eb24e5a121c829646ae1f998915c04dd2b02e4892a59b6fd9e3eaed0335"
+    },
+    "source_map": {
+      "path": "source_map.json",
+      "bytes": 1657,
+      "sha256": "bdbf72ed299ea8ab349a3e8651c2705920524741dc375ed4df72ad0b905096d8"
+    },
+    "evidence": {
+      "path": "evidence.jsonl",
+      "bytes": 2306,
+      "sha256": "fb9de374d27be0ad29f6aaa5d9d560e9fbe5f75231ecc4fb12de1a4ceb675f0b"
+    }
+  },
+  "sources": [
+    [
+      "",
+      null,
+      "S0002"
+    ],
+    [
+      "",
+      null,
+      "S0003"
+    ],
+    [
+      "",
+      null,
+      "S0004"
+    ],
+    [
+      "",
+      null,
+      "S0005"
+    ],
+    [
+      "",
+      null,
+      "S0006"
+    ]
+  ],
+  "evidence_summary": {
+    "drawn_items": 11,
+    "anchored": 11,
+    "anchor_rate": 1.0
+  },
+  "verification": {
+    "status": "pass",
+    "plan_errors": 0,
+    "plan_warnings": 1,
+    "export_fail": 0,
+    "export_warn": 0,
+    "checks": [
+      {
+        "code": "SVG-PARSE",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "code": "SVG-TEXT",
+        "status": "pass",
+        "detail": "20 text elements"
+      },
+      {
+        "code": "SVG-NO-RASTER",
+        "status": "pass",
+        "detail": "0 <image> elements"
+      },
+      {
+        "code": "SVG-LAYERS",
+        "status": "pass",
+        "detail": "layer-background, layer-title, layer-content, layer-connections, layer-entities, layer-footer"
+      },
+      {
+        "code": "SVG-METADATA",
+        "status": "pass",
+        "detail": "SIR metadata block present"
+      },
+      {
+        "code": "SVG-MIXED-TEXT-RUNS",
+        "status": "pass",
+        "detail": "11 mixed CJK+Latin strings, 0 without per-script tspans"
+      },
+      {
+        "code": "SVG-ENTITY-IDS",
+        "status": "pass",
+        "detail": "missing: []"
+      },
+      {
+        "code": "SVG-CONNECTION-IDS",
+        "status": "pass",
+        "detail": "missing: []"
+      },
+      {
+        "code": "SVG-ARROWHEADS",
+        "status": "pass",
+        "detail": "8 marker-end for 5 directed connections"
+      },
+      {
+        "code": "SVG-NO-START-ARROWS",
+        "status": "pass",
+        "detail": "0 marker-start (direction ambiguity)"
+      },
+      {
+        "code": "PDF-PAGE-SIZE",
+        "status": "pass",
+        "detail": "page [180.0, 120.0] mm vs canvas [180.0, 120.0]"
+      },
+      {
+        "code": "PDF-TEXT",
+        "status": "pass",
+        "detail": "240 chars extractable"
+      },
+      {
+        "code": "PDF-EMBEDDED",
+        "status": "pass",
+        "detail": "fonts=['BBCOLP+CairoFont-0-1', 'ZSFMDP+DejaVuSans-Bold', 'MPGRAO+DroidSansFallback', 'FJUOND+DejaVuSans']"
+      },
+      {
+        "code": "PDF-CJK-FONT",
+        "status": "pass",
+        "detail": "CJK text present (17 runs); fonts=['BBCOLP+CairoFont-0-1', 'ZSFMDP+DejaVuSans-Bold', 'MPGRAO+DroidSansFallback', 'FJUOND+DejaVuSans']; CJK extracted"
+      },
+      {
+        "code": "PDF-MIXED-FONTS",
+        "status": "pass",
+        "detail": "mixed CJK+Latin text needs both faces embedded; fonts=['BBCOLP+CairoFont-0-1', 'ZSFMDP+DejaVuSans-Bold', 'MPGRAO+DroidSansFallback', 'FJUOND+DejaVuSans']"
+      },
+      {
+        "code": "PDF-LABELS-EXTRACTABLE",
+        "status": "pass",
+        "detail": "6/6 entity labels found in normalized extracted text"
+      },
+      {
+        "code": "PNG-SIZE",
+        "status": "pass",
+        "detail": "2126x1417 vs expected [2126, 1417]"
+      },
+      {
+        "code": "PNG-DPI",
+        "status": "pass",
+        "detail": "dpi=[300.0, 300.0] expected 300"
+      },
+      {
+        "code": "PNG-INK",
+        "status": "pass",
+        "detail": "ink ratio 0.0998"
+      }
+    ]
+  },
+  "export": {
+    "canvas_mm": [
+      180.0,
+      120.0
+    ],
+    "dpi": 300,
+    "png_px": [
+      2126,
+      1417
+    ],
+    "pdf": true,
+    "png": true,
+    "font_cjk": "Droid Sans Fallback",
+    "font_cjk_ok": true
+  },
+  "uncertainty": [
+    "示例仅用于自测；进料泵到反应釜的介质按“进料”标注。"
+  ],
+  "omissions": [],
+  "exceptions": [
+    {
+      "kind": "plan_warning",
+      "code": "LEGEND-AUTOGEN",
+      "severity": "warning",
+      "message": "legend will be generated for 3 connection kinds",
+      "where": ""
+    }
+  ],
+  "output_contract": {
+    "editable_source": {
+      "format": "svg",
+      "required": true
+    },
+    "export_artifact": {
+      "format": "pdf",
+      "required": true
+    },
+    "figure_png": {
+      "format": "png",
+      "required": true
+    },
+    "content_map": {
+      "format": "json",
+      "required": true
+    }
+  },
+  "output_contract_values": {
+    "editable_source": {
+      "required": true,
+      "format": "svg",
+      "filename": "",
+      "status": "provided",
+      "path": "figure.svg",
+      "sha256": "068386d71342140f95670106d83d51313356c15afef0582cb81f50e17cc05bf6",
+      "bytes": 13599
+    },
+    "export_artifact": {
+      "required": true,
+      "format": "pdf",
+      "filename": "",
+      "status": "provided",
+      "path": "figure.pdf",
+      "sha256": "512bc1a5741d7f93e785aed076f550f54bd0df207ca7d101c8f85334274d86ff",
+      "bytes": 30804
+    },
+    "figure_png": {
+      "required": true,
+      "format": "png",
+      "filename": "",
+      "status": "provided",
+      "path": "figure.png",
+      "sha256": "adcc332b1e156b7013aa707ab872328b71792f3f74af87bde9007445903aae42",
+      "bytes": 134270
+    },
+    "content_map": {
+      "required": true,
+      "format": "json",
+      "filename": "",
+      "status": "provided",
+      "path": "content_map.json",
+      "sha256": "bc039eb24e5a121c829646ae1f998915c04dd2b02e4892a59b6fd9e3eaed0335",
+      "bytes": 6536
+    }
+  },
+  "contract_unresolved": [],
+  "provenance": {
+    "tool": "apparatus-route-draw",
+    "skill_version": "1.1.0",
+    "sir_version": "1.0",
+    "generated_at": "2026-12-11T17:46:54Z",
+    "plan_curation": {
+      "state": "curated"
+    },
+    "render": {
+      "scale": 1.0,
+      "overflow": false,
+      "natural": [
+        1432.06,
+        415.0
+      ]
+    }
+  },
+  "run": {
+    "case_id": "SYN-APP-01",
+    "input_mode": "generate",
+    "diagram_kind": "apparatus",
+    "model": "runtime",
+    "harness": "runtime"
+  },
+  "figure_png": "figure.png",
+  "example": true,
+  "note": "Synthetic example (not an official case); exports were deleted from the shipped copy."
+}

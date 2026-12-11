@@ -1,0 +1,45 @@
+{
+  "case_id": "SYN-CHART-01",
+  "title": "合成示例：分组柱状图（非正式案例）",
+  "task_type": "chart",
+  "materials": [
+    {
+      "path": "materials/data.csv",
+      "role": "源数据表"
+    }
+  ],
+  "chart": {
+    "type": "grouped_bar",
+    "x": "group",
+    "series": [
+      {
+        "column": "control",
+        "label": "Control",
+        "error_column": "control SD"
+      },
+      {
+        "column": "treated",
+        "label": "Treated",
+        "error_column": "treated SD"
+      }
+    ],
+    "x_label": "Group",
+    "y_label": "Activity",
+    "y_unit": "a.u.",
+    "show_n": true
+  },
+  "output_contract": {
+    "editable_source": {
+      "format": "svg",
+      "required": true
+    },
+    "export_artifact": {
+      "format": "pdf",
+      "required": true
+    },
+    "figure_png": {
+      "format": "png",
+      "required": true
+    }
+  }
+}

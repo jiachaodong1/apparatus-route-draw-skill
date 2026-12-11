@@ -1,0 +1,7 @@
+# Mandatory: Python >= 3.10 standard library only.
+# Optional accelerators (all detected at runtime; missing ones are reported):
+cairosvg>=2.5      # SVG -> PDF/PNG export backend
+Pillow>=9.0        # PNG DPI metadata and ink-coverage check
+PyMuPDF>=1.23      # PDF text/table extraction and PDF inspection
+lxml>=4.9          # source-preserving SVG edit mode
+# OCR (optional): tesseract-ocr system package enables scanned-PDF OCR.

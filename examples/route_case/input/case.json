@@ -1,0 +1,21 @@
+{
+  "case_id": "SYN-ROUTE-01",
+  "title": "合成示例：三阶段技术路线（非正式案例）",
+  "task_type": "technical_route",
+  "materials": [
+    {
+      "path": "materials/route.txt",
+      "role": "技术路线文本"
+    }
+  ],
+  "output_contract": {
+    "editable_source": {
+      "format": "svg",
+      "required": true
+    },
+    "export_artifact": {
+      "format": "pdf",
+      "required": true
+    }
+  }
+}
