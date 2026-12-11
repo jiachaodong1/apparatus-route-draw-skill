@@ -10,12 +10,12 @@
     "editable_source": {
       "path": "figure.svg",
       "bytes": 1476,
-      "sha256": "8ad3be6abebf137415841046574dc721320b72e02e50afae201b148f01aaf604"
+      "sha256": "16c026a8e3d6fc0c1c88d393070d86b646c959bb43238f6a76ce4dd8b0957675"
     },
     "pdf": {
       "path": "figure.pdf",
       "bytes": 7488,
-      "sha256": "6ece2e84c44f96163914c9104821eae5d457421772e7cf9ef8f248346696226e"
+      "sha256": "b1068ec9b920e20741e5f2fdfdfd189d1be894129305d669f80480dced71f2cb"
     },
     "png": {
       "path": "figure.png",
@@ -25,7 +25,7 @@
     "edit_report": {
       "path": "edit_report.json",
       "bytes": 5690,
-      "sha256": "7bb5b323ab40338741295226c50f39d63c26316c9eb43264eef9c4fa88c3363a"
+      "sha256": "b95ec27693dc5124519b5e5fd051066a74645684006c4b844bdb710ac2012660"
     },
     "content_map": {
       "path": "content_map.json",
@@ -35,7 +35,7 @@
     "verification": {
       "path": "verification_report.json",
       "bytes": 5708,
-      "sha256": "bc4f8a70789e1b744b79cea6de1921a6a0e315b318cb2b84125a214b9a9a0795"
+      "sha256": "e23280730613f78fad382b15819161004b7f046cc8b883ec9827f6f058ee17c6"
     }
   },
   "sources": [
@@ -162,7 +162,7 @@
   "provenance": {
     "tool": "apparatus-route-draw edit.py",
     "skill_version": "1.1.0",
-    "generated_at": "2026-12-11T17:46:54Z",
+    "generated_at": "2026-12-11T17:48:09Z",
     "source": {
       "source_kind": "svg",
       "source_path": "/tmp/playground-run-786-VLXUyF/skill/examples/edit_case/input/original.svg",

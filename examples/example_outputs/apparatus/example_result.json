@@ -16,8 +16,8 @@
     },
     "pdf": {
       "path": "figure.pdf",
-      "bytes": 30804,
-      "sha256": "512bc1a5741d7f93e785aed076f550f54bd0df207ca7d101c8f85334274d86ff"
+      "bytes": 30801,
+      "sha256": "bb8779cb673eae49e11e3f59301cbccbdcd86817a0b18864a92d695a8d6653b2"
     },
     "png": {
       "path": "figure.png",
@@ -32,12 +32,12 @@
     "content_map": {
       "path": "content_map.json",
       "bytes": 6536,
-      "sha256": "bc039eb24e5a121c829646ae1f998915c04dd2b02e4892a59b6fd9e3eaed0335"
+      "sha256": "0ee348f4e1d4661b6ce653feb96ced18812cd3334b1aa6b00e042ac7fba9f393"
     },
     "source_map": {
       "path": "source_map.json",
       "bytes": 1657,
-      "sha256": "bdbf72ed299ea8ab349a3e8651c2705920524741dc375ed4df72ad0b905096d8"
+      "sha256": "e96d642130b00645be8b3723183aa6db6f59ab087b77d69ea472d80bcee97b85"
     },
     "evidence": {
       "path": "evidence.jsonl",
@@ -243,8 +243,8 @@
       "filename": "",
       "status": "provided",
       "path": "figure.pdf",
-      "sha256": "512bc1a5741d7f93e785aed076f550f54bd0df207ca7d101c8f85334274d86ff",
-      "bytes": 30804
+      "sha256": "bb8779cb673eae49e11e3f59301cbccbdcd86817a0b18864a92d695a8d6653b2",
+      "bytes": 30801
     },
     "figure_png": {
       "required": true,
@@ -261,7 +261,7 @@
       "filename": "",
       "status": "provided",
       "path": "content_map.json",
-      "sha256": "bc039eb24e5a121c829646ae1f998915c04dd2b02e4892a59b6fd9e3eaed0335",
+      "sha256": "0ee348f4e1d4661b6ce653feb96ced18812cd3334b1aa6b00e042ac7fba9f393",
       "bytes": 6536
     }
   },
@@ -270,7 +270,7 @@
     "tool": "apparatus-route-draw",
     "skill_version": "1.1.0",
     "sir_version": "1.0",
-    "generated_at": "2026-12-11T17:46:54Z",
+    "generated_at": "2026-12-11T17:48:09Z",
     "plan_curation": {
       "state": "curated"
     },

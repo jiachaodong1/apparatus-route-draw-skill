@@ -16,8 +16,8 @@
     },
     "pdf": {
       "path": "figure.pdf",
-      "bytes": 36693,
-      "sha256": "8b3b2868bfce01701de66fd7b34b79a8591ea8b5678ead8bdcb566cf15607d48"
+      "bytes": 36692,
+      "sha256": "ab2c22b69f34b5578536ae04ce99913807911adc2016a5f4dc4128f39621153f"
     },
     "png": {
       "path": "figure.png",
@@ -26,23 +26,23 @@
     },
     "figure_spec": {
       "path": "figure_spec.json",
-      "bytes": 11899,
-      "sha256": "9250668a32382c42fae2ec3e5cba346417019a7e321535e70049462e8c5f000c"
+      "bytes": 12157,
+      "sha256": "5703772140268c561ae25ce191c57147cfd1de5207b70142f54aa6aa15c9d33d"
     },
     "content_map": {
       "path": "content_map.json",
-      "bytes": 3429,
-      "sha256": "3a65b7acc92cf447ee57752c4fce080493beeded11dd2a7fe6da59d475f6badc"
+      "bytes": 3687,
+      "sha256": "68d244a06c7bb7553fb9371f5197b3e34a06af706dfe58af4fa6730320b33b27"
     },
     "source_map": {
       "path": "source_map.json",
-      "bytes": 1421,
-      "sha256": "5d575821626a23fd7b56a71cdfadec46aacf4dcf7af05eaa52946e255065dd48"
+      "bytes": 1550,
+      "sha256": "ee20f4be6d48900e4ecee26eaec489a60e7572b21b562e884e1187aa7caf68e8"
     },
     "evidence": {
       "path": "evidence.jsonl",
-      "bytes": 1146,
-      "sha256": "62a0e172260eaf98a5f91a6ad56e4dbefb379503e5bd55ec2506a7080ef8b3cb"
+      "bytes": 1275,
+      "sha256": "9a9d78cc3060b8fe0ccb703afea95dcd9c4c14ff2e19cc55f366990539623494"
     }
   },
   "sources": [
@@ -210,8 +210,8 @@
       "filename": "",
       "status": "provided",
       "path": "figure.pdf",
-      "sha256": "8b3b2868bfce01701de66fd7b34b79a8591ea8b5678ead8bdcb566cf15607d48",
-      "bytes": 36693
+      "sha256": "ab2c22b69f34b5578536ae04ce99913807911adc2016a5f4dc4128f39621153f",
+      "bytes": 36692
     }
   },
   "contract_unresolved": [],
@@ -219,7 +219,7 @@
     "tool": "apparatus-route-draw",
     "skill_version": "1.1.0",
     "sir_version": "1.0",
-    "generated_at": "2026-12-11T17:46:54Z",
+    "generated_at": "2026-12-11T17:48:09Z",
     "plan_curation": {
       "state": "curated"
     },

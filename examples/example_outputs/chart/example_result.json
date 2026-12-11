@@ -16,8 +16,8 @@
     },
     "pdf": {
       "path": "figure.pdf",
-      "bytes": 14661,
-      "sha256": "4112de8d12af40e703ae30874c57d3b4d4644d81e0a16e260b56bf87d7687a67"
+      "bytes": 14662,
+      "sha256": "c68aa75fd525a448184ede2d268ad63a981e3aa818ee599dc6805afffcd25bfc"
     },
     "png": {
       "path": "figure.png",
@@ -32,12 +32,12 @@
     "content_map": {
       "path": "content_map.json",
       "bytes": 324,
-      "sha256": "b2d0152e3be9f6c45f3883e0eeaa0659bc38c2d4df8d0c5d319f34c3dcb08547"
+      "sha256": "72d6edb9f66aaecc65c5b72626aa91ac82fc5ab7cdabf4823aa3562f4f3eb768"
     },
     "source_map": {
       "path": "source_map.json",
       "bytes": 177,
-      "sha256": "2ca2fd105893b6771ec60e761b2c10925add87a3e614612bb7c97becf6f67694"
+      "sha256": "568b6916b0af1abc0c347828526a184c3ba514e0380e7a7f6ece1047fb3e20bf"
     },
     "evidence": {
       "path": "evidence.jsonl",
@@ -203,8 +203,8 @@
       "filename": "",
       "status": "provided",
       "path": "figure.pdf",
-      "sha256": "4112de8d12af40e703ae30874c57d3b4d4644d81e0a16e260b56bf87d7687a67",
-      "bytes": 14661
+      "sha256": "c68aa75fd525a448184ede2d268ad63a981e3aa818ee599dc6805afffcd25bfc",
+      "bytes": 14662
     },
     "figure_png": {
       "required": true,
@@ -221,7 +221,7 @@
     "tool": "apparatus-route-draw",
     "skill_version": "1.1.0",
     "sir_version": "1.0",
-    "generated_at": "2026-12-11T17:46:54Z",
+    "generated_at": "2026-12-11T17:48:09Z",
     "plan_curation": {
       "state": "curated"
     },
